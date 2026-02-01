@@ -1,0 +1,9 @@
+# LÖVE/Lua temporary files
+*.tmp
+*.bak
+*.swp
+
+# IDE/OS files
+.vscode/
+.idea/
+.DS_Store
